@@ -22,7 +22,7 @@
     "@aegisvolt/contracts": "workspace:*",
     "@aegisvolt/feature-flags": "workspace:*",
     "@aegisvolt/logger": "workspace:*",
-    "@apollo/server": "5.5.1",
+    "@apollo/server": "5.5.2",
     "@as-integrations/express5": "1.1.2",
     "@aws-sdk/client-dynamodb": "3.1163.0",
     "@aws-sdk/lib-dynamodb": "3.1163.0",
